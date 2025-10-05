@@ -1,0 +1,145 @@
+                                                                    Django
+
+In Django, a project is your overall site, and an app is a component or module
+ (e.g., blog, user-auth, dashboard). You can have multiple apps in one project.
+
+🛠️ Step-by-Step: Create an App
+*Features
+
+-Free and open source framework for building web apps for python
+-Less code Less Works
+-admin site
+-Object-relational mapper projec
+-Caching
+-Authentication
+
+*Limitation
+-Slow
+-Comparable to ASP.net
+
+
+Components of DJANGO
+
+1)manage.py:         CLI tool to interact with your project.
+2)settings.py:       All configuration settings.
+3)urls.py:           URL routing.
+4)wsgi.py/asgi.py:   Entry points for production servers.
+
+                                                 FOLDER STRUCTURE
+_______________________
+| mysite/             |
+| │                   |
+| ├── manage.py       |
+| └── mysite/         |
+|     ├── __init__.py |
+|     ├── settings.py |
+|     ├── urls.py     |
+|     ├── asgi.py     |
+|     └── wsgi.py     |
+|---------------------|
+
+                                                        COMMANDS
+
+->python manage.py help          shows all commands
+->python manage.py check         checks for project errors
+->python manage.py runserver     starts development server
+
+->python manage.py startapp myapp
+ ________________________
+|  myapp/               |
+|  ├── admin.py         |
+|  ├── apps.py          |
+|  ├── models.py        |
+|  ├── tests.py         |
+|  ├── views.py         |
+|  ├── __init__.py      |
+|  └── migrations/      |
+|       └── __init__.py |
+------------------------
+
+                                                       DESCRIPTION FILES
+
+File                 Purpose
+	                
+views.py	Logic for handling user requests
+models.py	Defines your database tables
+admin.py	Integrate models with Django admin
+apps.py	        App configuration
+tests.py	Automated test cases
+migrations/	DB schema change history
+
+                                                          HTTP REQUEST
+
+in views.py write a function to get request as parameter
+
+And in urls.py in myapp directory add path
+path('About/', views.About, name='About')
+
+                                                            TEMPLATES
+
+Instead of returning plain text using HttpResponse, Django lets you use real HTML pages with its template system.
+Templates allow you to:
+
+Render dynamic content (e.g., usernames, blog posts)
+Use Django Template Language (DTL) — like {% for %}, {{ variable }}, etc.
+
+                                                 MODELS & DATABASE 
+
+🔍 Concept
+Models define the structure of your database using Python classes.
+Each model becomes a table in the database, and each class attribute becomes a column.
+
+IN models.py
+->create the database there
+
+IN ADMIN PAGE : ADD
+ _________________________________
+|from django.contrib import admin |
+|from .models import TeamMember   |
+|                                 |
+|admin.site.register(TeamMember)  |
+-----------------------------------
+
+cmd COMMANDS
+
+python manage.py makemigrations
+python manage.py migrate
+python manage.py createsuperuser
+
+                                                    FORMS & USER INPUT
+
+Django makes it easy to handle form inputs from users — like 
+contact forms, comment boxes, or signup fields — using its built-in forms module.
+
+You can create:
+
+HTML forms manually OR
+Use Django’s ModelForm (recommended for models)
+We’ll use ModelForm to allow users to add a new team member via a form.
+
+                                                    CRUD Operations
+
+
+🔹 Intermediate Level (Phases 7–11)
+
+CRUD Operations (Create, Read, Update, Delete)
+Model Relationships (OneToMany, ManyToMany)
+Authentication System (Login, Logout, Signup)
+Custom User Model (Advanced Auth)
+
+Class-Based Views (CBVs)
+
+🔹 Advanced Features (Phases 12–16)
+
+Pagination, Filtering, and Search
+File Uploads & Media Files
+Email Integration (SMTP, Contact Forms)
+Custom Template Tags & Filters
+Signals, Middleware, and Context Processors
+
+🔹 Final Production Phases (Phases 17–20)
+
+Admin Panel Customization
+Testing with Django (Unit, Integration)
+Django REST Framework (APIs)
+Deployment (Vercel, Railway, Heroku, or VPS)
