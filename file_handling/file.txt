@@ -1,0 +1,5 @@
+Hello guys this is my first python writing file
+appending my first line
+ Using writelines  for the first time
+ This is the first line
+This is the second line

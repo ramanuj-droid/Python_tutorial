@@ -1,0 +1,41 @@
+BaseException
+ ├── SystemExit
+ ├── KeyboardInterrupt
+ └── Exception
+      ├── ArithmeticError
+      │    ├── ZeroDivisionError
+      │    └── OverflowError
+      ├── ValueError
+      ├── TypeError
+      ├── NameError
+      └── OSError
+
+| Exception           | Description                                            |
+| ------------------- | ------------------------------------------------------ |
+| `ZeroDivisionError` | Division by zero                                       |
+| `ValueError`        | Invalid value passed (e.g., converting `"abc"` to int) |
+| `TypeError`         | Operation applied to an object of inappropriate type   |
+| `IndexError`        | Invalid index for a sequence                           |
+| `KeyError`          | Key not found in a dictionary                          |
+| `FileNotFoundError` | File not found                                         |
+| `AttributeError`    | Accessing an undefined attribute                       |
+| `ImportError`       | Importing a non-existent module or object              |
+
+
+
+| Concept              | Description                                                           |
+| -------------------- | --------------------------------------------------------------------- |
+| Errors vs Exceptions | Syntax errors occur before execution; exceptions occur during runtime |
+| Built-in Exceptions  | Predefined error types in Python                                      |
+| Exception Hierarchy  | Organized inheritance from `BaseException`                            |
+| Purpose              | Make programs robust and crash-free                                   |
+
+| Concept                      | Description                                  |
+| ---------------------------- | -------------------------------------------- |
+| `raise`                      | Triggers exceptions manually                 |
+| `raise ExceptionType("msg")` | Raise with a custom message                  |
+| `raise` (alone)              | Re-raise the current exception               |
+| Common use                   | Validation, enforcing constraints, debugging |
+| Best practice                | Always include descriptive messages          |
+
+
